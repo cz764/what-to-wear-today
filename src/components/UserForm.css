@@ -1,0 +1,127 @@
+.user-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  text-align: left;
+}
+
+.uf-question {
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+
+.uf-question__label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 10px;
+  padding: 0;
+}
+
+.uf-counter {
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  background: var(--surface-2);
+  border-radius: 999px;
+  padding: 1px 8px;
+}
+
+/* Tags / chips */
+.uf-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.uf-tag {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.12s ease;
+  text-transform: capitalize;
+}
+
+.uf-tag:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.uf-tag--pill {
+  border-radius: 999px;
+}
+
+.uf-tag--on {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.uf-tag:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Inputs */
+.uf-input,
+.uf-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 0.85rem;
+  background: var(--surface);
+  color: var(--text);
+  margin-top: 8px;
+}
+
+.uf-input:focus,
+.uf-textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.uf-input--sm {
+  margin-top: 0;
+}
+
+.uf-custom-styles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 10px;
+}
+
+/* Q4 wardrobe sub-form */
+.uf-wardrobe {
+  display: grid;
+  gap: 12px;
+}
+
+.uf-wardrobe__group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.uf-wardrobe__title {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: capitalize;
+}
+
+.uf-textarea {
+  min-height: 52px;
+  resize: vertical;
+  margin-top: 0;
+}
